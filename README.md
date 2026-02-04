@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I’m Mohammad Sazu Mia — a .NET Developer from Dhaka, Bangladesh with 2 years of experience building ERP systems.
+Dynamic Full-Stack Developer with a solid 2-year track record in the .NET ecosystem. Expert in ASP.NET Core and Angular. I don’t just write code; I build solutions that scale. I’m a firm believer in hard work and am always looking for the next 'impossible' challenge to solve.
 
 
 ## 🌐 Socials:
